@@ -1,9 +1,9 @@
 {
-  "versionCode": 109,
-  "versionName": "1.45.0",
-  "apkUrl": "apk/nagwife-v1.45.0.apk",
-  "sha256": "3ff9ee1281e454cbe9e5171562b2f3e16031a83e8274cf1b244af6f8bb0d1295",
-  "notes": "업데이트 우편함을 공개 저장소로 옮겼습니다",
+  "versionCode": 110,
+  "versionName": "1.46.0",
+  "apkUrl": "apk/nagwife-v1.46.0.apk",
+  "sha256": "ceb32f29cc0411bf0f52e722789f5daf2aaba012f0a1f5e5192e4c2966e41b7f",
+  "notes": "줄임말 사전(키사→한국인터넷진흥원) · 숙박/FIT 양식 · 취소 정정 · 상신 표시 · 기간 직접 선택",
   "rulesVersion": 1,
   "rulesUrl": "rules/parsers.json"
 }
