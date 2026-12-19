@@ -2,7 +2,7 @@
   "versionCode": 110,
   "versionName": "1.46.0",
   "apkUrl": "apk/nagwife-v1.46.0.apk",
-  "sha256": "ceb32f29cc0411bf0f52e722789f5daf2aaba012f0a1f5e5192e4c2966e41b7f",
+  "sha256": "10ad9a66708d292efa94866bc0edf4b2a991f4016e9dceee6ffbb46d66772dbd",
   "notes": "줄임말 사전(키사→한국인터넷진흥원) · 숙박/FIT 양식 · 취소 정정 · 상신 표시 · 기간 직접 선택",
   "rulesVersion": 1,
   "rulesUrl": "rules/parsers.json"
