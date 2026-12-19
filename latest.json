@@ -1,0 +1,9 @@
+{
+  "versionCode": 109,
+  "versionName": "1.45.0",
+  "apkUrl": "apk/nagwife-v1.45.0.apk",
+  "sha256": "3ff9ee1281e454cbe9e5171562b2f3e16031a83e8274cf1b244af6f8bb0d1295",
+  "notes": "업데이트 우편함을 공개 저장소로 옮겼습니다",
+  "rulesVersion": 1,
+  "rulesUrl": "rules/parsers.json"
+}
