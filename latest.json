@@ -1,9 +1,9 @@
 {
-  "versionCode": 111,
-  "versionName": "1.47.0",
-  "apkUrl": "apk/nagwife-v1.47.0.apk",
-  "sha256": "b3958737a36a39ffc772f81361827dd2c61f4a3a0b0ff04a3f058f05b707ac15",
-  "notes": "계정 이전 — 업데이트 주소를 ytkang1986 으로",
-  "rulesVersion": 1,
+  "versionCode": 145,
+  "versionName": "1.80.0",
+  "apkUrl": "apk/nagwife-v1.80.0.apk",
+  "sha256": "b4f34057e3ec6ed76675533ee6343018048fa2278a4bb18c255f0a0226eb8380",
+  "notes": "알람이 한 시간 늦게 오던 까닭 — 정확한 알람 권한. 발신번호를 몰라도 본문이 결제면 인식. 알림 감시 자동 재부착",
+  "rulesVersion": 3,
   "rulesUrl": "rules/parsers.json"
 }
