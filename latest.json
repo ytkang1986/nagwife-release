@@ -1,9 +1,9 @@
 {
-  "versionCode": 145,
-  "versionName": "1.80.0",
-  "apkUrl": "apk/nagwife-v1.80.0.apk",
-  "sha256": "b4f34057e3ec6ed76675533ee6343018048fa2278a4bb18c255f0a0226eb8380",
-  "notes": "알람이 한 시간 늦게 오던 까닭 — 정확한 알람 권한. 발신번호를 몰라도 본문이 결제면 인식. 알림 감시 자동 재부착",
+  "versionCode": 157,
+  "versionName": "1.92.0",
+  "apkUrl": "apk/nagwife-v1.92.0.apk",
+  "sha256": "a5eb44c46a38733bd08504cbfc74990d01a2e8e439bd43c0a0b4400a0518c81f",
+  "notes": "지우기 수정 — 밀어서 손을 떼면 바로 묻는다. 단추 클릭에 기대지 않음. 지울 수 없는 줄은 이유를 알린다",
   "rulesVersion": 3,
   "rulesUrl": "rules/parsers.json"
 }
