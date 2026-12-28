@@ -1,9 +1,9 @@
 {
-  "versionCode": 161,
-  "versionName": "1.96.0",
-  "apkUrl": "apk/nagwife-v1.96.0.apk",
-  "sha256": "b5195a27315747e072ff8640a1db361e0161bdd4145703fa0677ab4ed77b550b",
-  "notes": "호칭이 말하는 사람의 것이다 — 와이프가 앱 모드(경리) 기준 '영탁 선배'로 부르던 것",
+  "versionCode": 162,
+  "versionName": "1.97.0",
+  "apkUrl": "apk/nagwife-v1.97.0.apk",
+  "sha256": "4c69cd6d0890bf86c78113a717522671b1181981312f60b2baa5a07a3d492391",
+  "notes": "중복 판정이 진짜 결제를 버리지 않는다 — 본문이 다르면 다른 결제, 같은 본문도 10분·90초 기준. 저장은 Intake 한 곳. 빌드가 시험 실패 시 멈춘다",
   "rulesVersion": 3,
   "rulesUrl": "rules/parsers.json"
 }
