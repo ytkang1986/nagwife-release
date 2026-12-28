@@ -1,9 +1,9 @@
 {
-  "versionCode": 157,
-  "versionName": "1.92.0",
-  "apkUrl": "apk/nagwife-v1.92.0.apk",
-  "sha256": "a5eb44c46a38733bd08504cbfc74990d01a2e8e439bd43c0a0b4400a0518c81f",
-  "notes": "지우기 수정 — 밀어서 손을 떼면 바로 묻는다. 단추 클릭에 기대지 않음. 지울 수 없는 줄은 이유를 알린다",
+  "versionCode": 161,
+  "versionName": "1.96.0",
+  "apkUrl": "apk/nagwife-v1.96.0.apk",
+  "sha256": "b5195a27315747e072ff8640a1db361e0161bdd4145703fa0677ab4ed77b550b",
+  "notes": "호칭이 말하는 사람의 것이다 — 와이프가 앱 모드(경리) 기준 '영탁 선배'로 부르던 것",
   "rulesVersion": 3,
   "rulesUrl": "rules/parsers.json"
 }
